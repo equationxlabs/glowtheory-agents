@@ -2,6 +2,12 @@
 
 Connects Claude to your GlowTheory account at https://mcp.glowtheory.app/mcp. After you sign in, Claude can read your skin profile, concerns, AM/PM routine and shelf, and save products, skin check-ins and event prep plans back to your account. Every tool acts only on the signed-in user's own data.
 
+## Install
+
+```
+/plugin install glowtheory --marketplace equationxlabs/glowtheory-agents
+```
+
 ## Skills
 
 - `routine-check`: looks for active conflicts, too many actives, repeated ingredients and shelf products you aren't using.
