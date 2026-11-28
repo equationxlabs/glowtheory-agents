@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "glowtheory",
+  "description": "GlowTheory for Claude: your skin profile, routine and shelf as context, plus skills for routine checks, product checks and event prep.",
+  "owner": { "name": "GlowTheory", "url": "https://glowtheory.app" },
+  "plugins": [
+    {
+      "name": "glowtheory",
+      "description": "Connects Claude to your GlowTheory account (skin profile, AM/PM routine, shelf) and adds skills for checking your routine, checking a product, planning for an event and logging how your skin feels.",
+      "category": "lifestyle",
+      "source": "./plugins/glowtheory",
+      "homepage": "https://glowtheory.app/connect"
+    }
+  ]
+}

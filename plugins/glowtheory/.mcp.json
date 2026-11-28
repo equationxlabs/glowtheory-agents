@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "glowtheory": {
+      "type": "http",
+      "url": "https://mcp.glowtheory.app/mcp"
+    }
+  }
+}
