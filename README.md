@@ -5,7 +5,7 @@ Connect Claude to your GlowTheory account. Claude can read your skin profile, AM
 ## Claude Code
 
 ```
-/plugin marketplace add ilarumk/glowtheory-agents
+/plugin marketplace add equationxlabs/glowtheory-agents
 /plugin install glowtheory@glowtheory
 ```
 

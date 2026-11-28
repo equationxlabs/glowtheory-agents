@@ -2,7 +2,10 @@
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "glowtheory",
   "description": "GlowTheory for Claude: your skin profile, routine and shelf as context, plus skills for routine checks, product checks and event prep.",
-  "owner": { "name": "GlowTheory", "url": "https://glowtheory.app" },
+  "owner": {
+    "name": "EquationX",
+    "url": "https://glowtheory.app"
+  },
   "plugins": [
     {
       "name": "glowtheory",

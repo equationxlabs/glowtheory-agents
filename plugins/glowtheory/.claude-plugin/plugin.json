@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "description": "Connects Claude to your GlowTheory account and adds skincare skills: routine check, product check, event prep and skin check-in.",
   "author": {
-    "name": "GlowTheory",
+    "name": "EquationX",
     "url": "https://glowtheory.app"
   },
   "homepage": "https://glowtheory.app/connect",
-  "repository": "https://github.com/ilarumk/glowtheory-agents",
+  "repository": "https://github.com/equationxlabs/glowtheory-agents",
   "license": "MIT",
   "keywords": [
     "skincare",
