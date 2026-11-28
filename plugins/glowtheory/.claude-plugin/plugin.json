@@ -1,5 +1,6 @@
 {
   "name": "glowtheory",
+  "displayName": "GlowTheory",
   "version": "1.0.0",
   "description": "Connects Claude to your GlowTheory account and adds skincare skills: routine check, product check, event prep and skin check-in.",
   "author": {
@@ -15,5 +16,8 @@
     "mcp",
     "glowtheory"
   ],
-  "privacyPolicyUrl": "https://glowtheory.app/privacy"
+  "privacyPolicyUrl": "https://glowtheory.app/privacy",
+  "documentationUrl": "https://glowtheory.app/connect",
+  "supportUrl": "mailto:hello@glowtheory.app",
+  "termsOfServiceUrl": "https://glowtheory.app/terms"
 }
